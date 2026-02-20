@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/1 - Domain/">
+    <Project Path="Company.Auth.Domain/Company.Auth.Domain.csproj" Id="6ade2b6f-f550-48ef-be25-401f348fd5eb" />
+  </Folder>
+  <Folder Name="/2 - Application/">
+    <Project Path="Company.Auth.Application.Common/Company.Auth.Application.Common.csproj" Id="14c6a65e-9606-4a3d-8222-a6b3930c4b87" />
+    <Project Path="Company.Auth.Application.Interface/Company.Auth.Application.Interface.csproj" Id="a8f7209f-3eb3-44d2-a1ad-7c781b75e04b" />
+    <Project Path="Company.Auth.Application.UseCases/Company.Auth.Application.UseCases.csproj" Id="6d758a57-4c49-4081-9b4d-1f4c47be0c5e" />
+  </Folder>
+  <Folder Name="/3 - Infrastructure/">
+    <Project Path="Company.Auth.Infrastructure/Company.Auth.Infrastructure.csproj" Id="4a26090c-6c7d-45b4-9624-8bb399a8ec50" />
+    <Project Path="Company.Auth.Persistence/Company.Auth.Persistence.csproj" Id="c98b9a59-4c3e-40cd-9943-6d2255371dc0" />
+  </Folder>
+  <Folder Name="/4 - CrossCutting/">
+    <Project Path="Company.Auth.Cross.Common/Company.Auth.Cross.Common.csproj" Id="fcfd093e-549f-406c-bde0-6a9802683659" />
+    <Project Path="Company.Auth.Cross.Logging/Company.Auth.Cross.Logging.csproj" Id="69325a56-4b7a-406a-ab18-cb279942a9c0" />
+  </Folder>
+  <Folder Name="/5 - Service/">
+    <Project Path="Company.Auth.Service.WebApi/Company.Auth.Service.WebApi.csproj" Id="9dce4194-4ca3-4451-92f6-812863f275a3" />
+  </Folder>
+</Solution>
